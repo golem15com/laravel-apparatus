@@ -13,11 +13,17 @@
             "email": "lukasz@c-call.eu",
             "homepage": "http://keios.eu",
             "role": "Developer"
+        },
+        {
+            "name": "Jakub Zych",
+            "email": "jakub@keios.eu",
+            "homepage": "http://keios.eu",
+            "role": "Developer"
         }
     ],
     "require": {
         "php": ">=5.4.0",
-        "illuminate/support": "5.5.*",
+        "illuminate/support": "6.*",
         "keios/apparatus": "1.0.*@dev"
     },
     "autoload": {
@@ -28,7 +34,8 @@
     "minimum-stability": "stable",
     "extra": {
         "branch-alias": {
-            "dev-master": "1.0-dev"
+            "dev-master": "1.0-dev",
+            "dev-develop": "1.1-dev"
         }
     }
 }
