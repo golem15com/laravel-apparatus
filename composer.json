@@ -25,6 +25,12 @@
             "Keios\\LaravelApparatus\\": "src"
         }
     },
+    "repositories": [
+      {
+        "type": "vcs",
+        "url": "https://keiosweb@bitbucket.org/keiosdevs/apparatus.git"
+      }
+    ],
     "minimum-stability": "stable",
     "extra": {
         "branch-alias": {
